@@ -1,0 +1,364 @@
+{
+  "products": {
+    "کباب کوبیده": {
+      "total_sentences": 9,
+      "positive_sentences": 7,
+      "satisfaction_pct": 77.8,
+      "avg_rating": 3.67,
+      "aspects": {
+        "taste": {
+          "label_fa": "طعم",
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "price": {
+          "label_fa": "قیمت",
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "delivery": {
+          "label_fa": "ارسال و زمان تحویل",
+          "mentions": 2,
+          "positive": 1,
+          "negative": 1,
+          "satisfaction_pct": 50.0
+        },
+        "packaging": {
+          "label_fa": "بسته‌بندی",
+          "mentions": 2,
+          "positive": 0,
+          "negative": 2,
+          "satisfaction_pct": 0.0
+        },
+        "service": {
+          "label_fa": "سرویس و برخورد پرسنل",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "ingredient_quality": {
+          "label_fa": "کیفیت مواد اولیه",
+          "mentions": 3,
+          "positive": 3,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        }
+      },
+      "strengths": [
+        "ingredient_quality",
+        "taste",
+        "price"
+      ],
+      "weaknesses": [
+        "delivery",
+        "packaging"
+      ],
+      "insufficient_data_aspects": [
+        "service"
+      ]
+    },
+    "پیتزا پپرونی": {
+      "total_sentences": 8,
+      "positive_sentences": 7,
+      "satisfaction_pct": 87.5,
+      "avg_rating": 3.5,
+      "aspects": {
+        "taste": {
+          "label_fa": "طعم",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "price": {
+          "label_fa": "قیمت",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "delivery": {
+          "label_fa": "ارسال و زمان تحویل",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "packaging": {
+          "label_fa": "بسته‌بندی",
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "ingredient_quality": {
+          "label_fa": "کیفیت مواد اولیه",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        }
+      },
+      "strengths": [
+        "packaging"
+      ],
+      "weaknesses": [],
+      "insufficient_data_aspects": [
+        "taste",
+        "price",
+        "delivery",
+        "ingredient_quality"
+      ]
+    },
+    "قهوه لاته": {
+      "total_sentences": 6,
+      "positive_sentences": 4,
+      "satisfaction_pct": 66.7,
+      "avg_rating": 3.5,
+      "aspects": {
+        "taste": {
+          "label_fa": "طعم",
+          "mentions": 2,
+          "positive": 1,
+          "negative": 1,
+          "satisfaction_pct": 50.0
+        },
+        "price": {
+          "label_fa": "قیمت",
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "delivery": {
+          "label_fa": "ارسال و زمان تحویل",
+          "mentions": 2,
+          "positive": 1,
+          "negative": 1,
+          "satisfaction_pct": 50.0
+        },
+        "packaging": {
+          "label_fa": "بسته‌بندی",
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "satisfaction_pct": 0.0
+        }
+      },
+      "strengths": [
+        "price"
+      ],
+      "weaknesses": [
+        "taste",
+        "delivery"
+      ],
+      "insufficient_data_aspects": [
+        "packaging"
+      ]
+    },
+    "سالاد سزار": {
+      "total_sentences": 6,
+      "positive_sentences": 4,
+      "satisfaction_pct": 66.7,
+      "avg_rating": 3.5,
+      "aspects": {
+        "taste": {
+          "label_fa": "طعم",
+          "mentions": 2,
+          "positive": 1,
+          "negative": 1,
+          "satisfaction_pct": 50.0
+        },
+        "price": {
+          "label_fa": "قیمت",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "delivery": {
+          "label_fa": "ارسال و زمان تحویل",
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "satisfaction_pct": 0.0
+        },
+        "packaging": {
+          "label_fa": "بسته‌بندی",
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "ingredient_quality": {
+          "label_fa": "کیفیت مواد اولیه",
+          "mentions": 4,
+          "positive": 2,
+          "negative": 2,
+          "satisfaction_pct": 50.0
+        }
+      },
+      "strengths": [
+        "packaging"
+      ],
+      "weaknesses": [
+        "ingredient_quality",
+        "taste"
+      ],
+      "insufficient_data_aspects": [
+        "price",
+        "delivery"
+      ]
+    },
+    "ساندویچ مرغ": {
+      "total_sentences": 7,
+      "positive_sentences": 6,
+      "satisfaction_pct": 85.7,
+      "avg_rating": 3.86,
+      "aspects": {
+        "taste": {
+          "label_fa": "طعم",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "price": {
+          "label_fa": "قیمت",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "delivery": {
+          "label_fa": "ارسال و زمان تحویل",
+          "mentions": 2,
+          "positive": 2,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "packaging": {
+          "label_fa": "بسته‌بندی",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "service": {
+          "label_fa": "سرویس و برخورد پرسنل",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "ingredient_quality": {
+          "label_fa": "کیفیت مواد اولیه",
+          "mentions": 2,
+          "positive": 1,
+          "negative": 1,
+          "satisfaction_pct": 50.0
+        }
+      },
+      "strengths": [
+        "delivery"
+      ],
+      "weaknesses": [
+        "ingredient_quality"
+      ],
+      "insufficient_data_aspects": [
+        "taste",
+        "price",
+        "packaging",
+        "service"
+      ]
+    },
+    "دسر تیرامیسو": {
+      "total_sentences": 6,
+      "positive_sentences": 5,
+      "satisfaction_pct": 83.3,
+      "avg_rating": 3.67,
+      "aspects": {
+        "taste": {
+          "label_fa": "طعم",
+          "mentions": 3,
+          "positive": 3,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "price": {
+          "label_fa": "قیمت",
+          "mentions": 1,
+          "positive": 1,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        },
+        "delivery": {
+          "label_fa": "ارسال و زمان تحویل",
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "satisfaction_pct": 0.0
+        },
+        "packaging": {
+          "label_fa": "بسته‌بندی",
+          "mentions": 1,
+          "positive": 0,
+          "negative": 1,
+          "satisfaction_pct": 0.0
+        },
+        "ingredient_quality": {
+          "label_fa": "کیفیت مواد اولیه",
+          "mentions": 3,
+          "positive": 3,
+          "negative": 0,
+          "satisfaction_pct": 100.0
+        }
+      },
+      "strengths": [
+        "taste",
+        "ingredient_quality"
+      ],
+      "weaknesses": [],
+      "insufficient_data_aspects": [
+        "price",
+        "delivery",
+        "packaging"
+      ]
+    }
+  },
+  "comparison": {
+    "ranking": [
+      {
+        "product_name": "پیتزا پپرونی",
+        "satisfaction_pct": 87.5
+      },
+      {
+        "product_name": "ساندویچ مرغ",
+        "satisfaction_pct": 85.7
+      },
+      {
+        "product_name": "دسر تیرامیسو",
+        "satisfaction_pct": 83.3
+      },
+      {
+        "product_name": "کباب کوبیده",
+        "satisfaction_pct": 77.8
+      },
+      {
+        "product_name": "قهوه لاته",
+        "satisfaction_pct": 66.7
+      },
+      {
+        "product_name": "سالاد سزار",
+        "satisfaction_pct": 66.7
+      }
+    ],
+    "best_product": "پیتزا پپرونی",
+    "worst_product": "سالاد سزار"
+  }
+}
